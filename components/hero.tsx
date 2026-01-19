@@ -22,12 +22,16 @@ export function Hero() {
           </p>
 
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Button size="lg" className="h-12 px-8 text-base">
-              Join the Waitlist
-              <ArrowRight className="ml-2 w-4 h-4" />
+            <Button size="lg" className="h-12 px-8 text-base" asChild>
+              <a href="#contact">
+                Join the Waitlist
+                <ArrowRight className="ml-2 w-4 h-4" />
+              </a>
             </Button>
-            <Button variant="outline" size="lg" className="h-12 px-8 text-base bg-transparent">
-              Learn More
+            <Button variant="outline" size="lg" className="h-12 px-8 text-base bg-transparent" asChild>
+              <a href="#about">
+                Learn More
+              </a>
             </Button>
           </div>
         </div>

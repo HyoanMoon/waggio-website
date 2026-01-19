@@ -34,8 +34,8 @@ export function Header() {
           </nav>
 
           <div className="hidden md:flex items-center gap-4">
-            <Button size="sm">
-              Join Waitlist
+            <Button size="sm" asChild>
+              <a href="#contact">Join Waitlist</a>
             </Button>
           </div>
 
@@ -64,8 +64,8 @@ export function Header() {
                 Team
               </a>
               <div className="flex flex-col gap-2 pt-4 border-t border-border">
-                <Button size="sm">
-                  Join Waitlist
+                <Button size="sm" asChild>
+                  <a href="#contact">Join Waitlist</a>
                 </Button>
               </div>
             </nav>
