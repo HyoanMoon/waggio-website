@@ -35,7 +35,6 @@ export function Footer() {
           <div>
             <h4 className="font-semibold text-foreground mb-4">Connect</h4>
             <ul className="space-y-3">
-              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Twitter</a></li>
               <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground transition-colors">LinkedIn</a></li>
             </ul>
           </div>
@@ -45,10 +44,7 @@ export function Footer() {
           <p className="text-sm text-muted-foreground">
             © 2026 Waggio. All rights reserved.
           </p>
-          <div className="flex items-center gap-6">
-            <a href="#" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-              Twitter
-            </a>
+          <div className="flex items-center">
             <a href="#" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               LinkedIn
             </a>

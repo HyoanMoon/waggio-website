@@ -1,18 +1,16 @@
-import { Linkedin, Twitter } from "lucide-react";
+import { Linkedin } from "lucide-react";
 
 export function Team() {
   const team = [
     {
       name: "Hyoan Moon",
       role: "Co-Founder & CEO",
-      linkedin: "#",
-      twitter: "#",
+      linkedin: "https://www.linkedin.com/in/hyoanmoon",
     },
     {
       name: "Jiwon Ham",
       role: "Co-Founder & CTO",
       linkedin: "#",
-      twitter: "#",
     },
   ];
 
@@ -33,7 +31,7 @@ export function Team() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
           {team.map((member, i) => (
             <div
               key={i}
@@ -54,20 +52,13 @@ export function Team() {
                 {member.role}
               </p>
 
-              <div className="flex items-center justify-center gap-4 mt-6">
+              <div className="flex items-center justify-center mt-6">
                 <a
                   href={member.linkedin}
                   className="text-muted-foreground hover:text-foreground transition-colors"
                   aria-label={`${member.name}'s LinkedIn`}
                 >
                   <Linkedin className="w-5 h-5" />
-                </a>
-                <a
-                  href={member.twitter}
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                  aria-label={`${member.name}'s Twitter`}
-                >
-                  <Twitter className="w-5 h-5" />
                 </a>
               </div>
             </div>
